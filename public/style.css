@@ -1,0 +1,26 @@
+/*
+:root{
+    --couleur-primaire:red;
+    background-color: var(--couleur-primaire) !important;
+    idem pour --bordures ou --image-background
+
+    c'est utile surtout avec des charte graphique
+    
+}
+    */
+
+.navbar img {
+    max-height: 80px;
+}
+
+.article {
+    border: 2px solid #d1d1d1;
+    border-radius: 5px;
+    background-color: rgb(247, 250, 250);
+    box-shadow: inset 0 0 1em rgb(252, 252, 252), 0 0 1em rgba(44, 185, 251, 0.498);
+}
+
+.thumbnail img {
+    max-width: 100px;
+    margin: 10px;
+}

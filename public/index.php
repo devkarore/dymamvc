@@ -1,4 +1,5 @@
 <?php
+// Bonjour Carole :)
 // Inclusions des contantes DB, DB_HOST etc...
 
 require_once '../config/database.php';
